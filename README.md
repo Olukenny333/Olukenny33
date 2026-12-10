@@ -57,7 +57,6 @@ Governance, Risk and Compliance Specialist with experience supporting informatio
 # Operational Deliverables
 | Deliverable                         | What your work would demonstrate                                                                |
 | ----------------------------------- | ----------------------------------------------------------------------------------------------- |
-| Security policies and procedures    | Documented requirements, responsibilities, approval paths, and operating expectations           |
 | System Security Plan contributions  | Accurate descriptions of system boundaries, control implementations, ownership, and inheritance |
 | Control compliance matrix           | Traceability between requirements, implementations, evidence, and assessment status             |
 | Risk register                       | Clear risk statements, owners, treatment plans, status, and escalation needs                    |
