@@ -27,11 +27,10 @@ Governance, Risk and Compliance Specialist with experience supporting informatio
 # Tools
 | Category                                | Tools / Platforms                                                                      |
 | --------------------------------------- | -------------------------------------------------------------------------------------- |
-| Compliance Tracking and Analysis        | Microsoft Excel                                                                        |
 | Project Planning                        | Microsoft Project, Microsoft Planner                                                   |
 | Collaboration and Documentation         | Microsoft Teams, SharePoint                                                            |
 | Cloud Environments                      | Microsoft Azure, Azure Government, AWS, AWS GovCloud                                   |
-| GRC Workflow Platforms                  | ServiceNow Integrated Risk Management (IRM), Archer                                    |
+| GRC Workflow Platforms, Compliance Tracking                 | ServiceNow Integrated Risk Management (IRM), Archer                                    |
 | Authentication and Access Management    | Okta, PingOne                                                                          |
 | Identity Governance and Administration  | Saviynt                                                                                |
 | Vulnerability Assessment and Management | Tenable Nessus, Tenable Security Center, Tenable Vulnerability Management, Qualys VMDR |
@@ -92,5 +91,10 @@ Masters degree in Organizational Leadership -ECPI University
 •	AWS Certified Security – Specialty
 •	Certified Information Security Manager (CISM)
 •	Certified Information Systems Auditor (CISA)
+
+# Connect With Me
+LinkedIn
+
+Email
 
 
